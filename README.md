@@ -1,2 +1,1 @@
-# Learning Git
-Added from feature branch
+Change from main branch
